@@ -6,5 +6,5 @@
 </p>
 
 <p align="center">
-  <sub>The characters come from my own game. Click a scene to open the project.</sub>
+  <sub>The characters come from my own game.</sub>
 </p>
